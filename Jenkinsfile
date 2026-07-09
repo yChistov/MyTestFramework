@@ -11,13 +11,13 @@ pipeline {
 	stages {
 		stage('Test') {
 			steps {
-				sh 'mvn clean test -Dbrowser=${browser} -Denvironment=${environment} -Dselenoid.url=${selenoidUrl}'
+				sh "mvn clean test -Dbrowser=${params.browser ?: 'chrome'} -Denvironment=${params.environment ?: 'docker'} -Dselenoid.url=${params.selenoidUrl ?: 'http://host.docker.internal:8080/wd/hub'}"
 			}
 		}
 	}
 	post {
 		always {
-			allure includeProperties: false, results: [[path: 'target/allure-results']]
+			allure commandline: 'allure', includeProperties: false, results: [[path: 'target/allure-results']]
 		}
 	}
 }
