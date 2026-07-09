@@ -1,17 +1,23 @@
 pipeline {
 	agent any
+	tools {
+		maven 'mvn'
+	}
+	parameters {
+		choice(name: 'browser', choices: ['chrome', 'firefox', 'opera'], description: 'Browser to run tests on')
+		choice(name: 'environment', choices: ['docker', 'local', 'aws'], description: 'Test environment')
+		string(name: 'selenoidUrl', defaultValue: 'http://host.docker.internal:8080/wd/hub', description: 'Selenoid hub URL')
+	}
 	stages {
-		stage('Build') {
-		    steps {
-			    withMaven(maven: 'mvn') {
-				    sh "mvn clean install -Dbrowser=${browser} -Denvironment=${environment}"
-			    }
-		    }
+		stage('Test') {
+			steps {
+				sh 'mvn clean test -Dbrowser=${browser} -Denvironment=${environment} -Dselenoid.url=${selenoidUrl}'
+			}
 		}
 	}
 	post {
 		always {
-			cleanWs()
+			allure includeProperties: false, results: [[path: 'target/allure-results']]
 		}
 	}
 }

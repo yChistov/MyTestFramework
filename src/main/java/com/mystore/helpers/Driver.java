@@ -2,28 +2,25 @@ package com.mystore.helpers;
 
 import com.codeborne.selenide.Configuration;
 import com.codeborne.selenide.Selenide;
-import com.codeborne.selenide.SelenideElement;
 import com.codeborne.selenide.WebDriverRunner;
 import com.mystore.app.AppConfig;
 import com.mystore.core.AWSSelenoidDriverProvider;
 import com.mystore.core.LocalDriverProvider;
 import com.mystore.core.SelenoidDriverProvider;
-import io.qameta.allure.Attachment;
+import io.qameta.allure.Allure;
 import org.openqa.selenium.*;
-import org.openqa.selenium.logging.LogEntries;
-import org.openqa.selenium.logging.LogEntry;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
+import java.io.ByteArrayInputStream;
 import java.time.Duration;
-import java.util.List;
 import java.util.Objects;
-
-import static com.codeborne.selenide.Selenide.$;
 
 public class Driver {
 
-    static String shadowLocator = "return arguments[0].shadowRoot";
+    private static final Logger logger = LoggerFactory.getLogger(Driver.class);
 
     public static void initDriver() {
         TestConfig.initConfig();
@@ -31,7 +28,7 @@ public class Driver {
         Configuration.holdBrowserOpen = false;
         Configuration.screenshots = false;
         Configuration.headless = TestConfig.isHeadless();
-        switch (TestConfig.environment) {
+        switch (TestConfig.getEnvironment()) {
             case "local":
                 Configuration.browser = LocalDriverProvider.class.getName();
                 break;
@@ -41,6 +38,9 @@ public class Driver {
             case "aws":
                 Configuration.browser = AWSSelenoidDriverProvider.class.getName();
                 break;
+            default:
+                logger.warn("Unknown environment '{}', falling back to local", TestConfig.getEnvironment());
+                Configuration.browser = LocalDriverProvider.class.getName();
         }
     }
 
@@ -57,25 +57,21 @@ public class Driver {
     }
 
     public static void executeJs(String script) {
-        JavascriptExecutor js = (JavascriptExecutor) currentDriver();
         try {
-            js.executeScript(script);
-        } catch (Exception e) {
-            e.printStackTrace();
+            ((JavascriptExecutor) currentDriver()).executeScript(script);
+        } catch (JavascriptException e) {
+            logger.warn("JavaScript execution failed: {}", e.getMessage());
         }
     }
 
     public static void waitForUrlContains(String urlChunk) {
-        WebDriverWait wait = new WebDriverWait(currentDriver(), Duration.ofSeconds(10));
-        wait.until(ExpectedConditions.urlContains(urlChunk));
+        new WebDriverWait(currentDriver(), Duration.ofSeconds(10))
+                .until(ExpectedConditions.urlContains(urlChunk));
     }
 
     public static void waitForUrlDoesNotContain(String urlChunk) {
-        int maxTime = 20;
-        while (Objects.requireNonNull(currentDriver().getCurrentUrl()).contains(urlChunk) && maxTime > 0) {
-            wait(1);
-            maxTime--;
-        }
+        new WebDriverWait(currentDriver(), Duration.ofSeconds(20))
+                .until(driver -> !Objects.requireNonNull(driver.getCurrentUrl()).contains(urlChunk));
     }
 
     public static void maximize() {
@@ -87,7 +83,7 @@ public class Driver {
     }
 
     public static void clearAllCookies() {
-        open(AppConfig.baseUrl);
+        open(AppConfig.HEROKUAPP_URL);
         Selenide.clearBrowserCookies();
         Selenide.clearBrowserLocalStorage();
     }
@@ -95,21 +91,6 @@ public class Driver {
     public static void close() {
         currentDriver().quit();
     }
-
-    public static void wait(int seconds) {
-        try {
-            Thread.sleep(seconds * 1000L);
-        } catch (InterruptedException e) {
-            e.printStackTrace();
-        }
-    }
-
-    public static List<LogEntry> getBrowserLogs() {
-        LogEntries log = currentDriver().manage().logs().get("browser");
-        return log.getAll();
-    }
-
-    // COOKIES
 
     public static void addCookie(Cookie cookie) {
         currentDriver().manage().addCookie(cookie);
@@ -123,19 +104,9 @@ public class Driver {
         currentDriver().manage().deleteCookieNamed(cookieName);
     }
 
-    @Attachment(type = "image/png")
     public static byte[] screenshot() {
-        return ((TakesScreenshot) currentDriver()).getScreenshotAs(OutputType.BYTES);
-    }
-
-    public static SelenideElement expandRootElement(SelenideElement element) {
-        WebElement rootElement = Selenide.executeJavaScript(shadowLocator, element);
-        return $(Objects.requireNonNull(rootElement));
-    }
-
-    public static WebElement expandElement(WebElement element) {
-        return (WebElement)
-                ((JavascriptExecutor) currentDriver())
-                        .executeScript(shadowLocator, element);
+        byte[] bytes = ((TakesScreenshot) currentDriver()).getScreenshotAs(OutputType.BYTES);
+        Allure.addAttachment("screenshot", "image/png", new ByteArrayInputStream(bytes), "png");
+        return bytes;
     }
 }

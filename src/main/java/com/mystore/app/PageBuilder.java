@@ -27,10 +27,10 @@ public class PageBuilder {
     }
 
     public static GoogleHomePage buildGoogleHomePage() {
-        return new GoogleHomePage("/ncr");
+        return new GoogleHomePage(AppConfig.GOOGLE_URL, "");
     }
 
     public static ElmirPage buildElmirPage() {
-        return new ElmirPage("/");
+        return new ElmirPage(AppConfig.ELMIR_URL, "/");
     }
 }

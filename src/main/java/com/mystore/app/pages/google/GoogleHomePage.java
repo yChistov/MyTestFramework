@@ -9,14 +9,13 @@ import static com.codeborne.selenide.Selenide.$;
 
 public class GoogleHomePage extends BasePage {
 
-  private final SelenideElement inputField = $(By.name("q"));
+    private final SelenideElement inputField = $(By.name("q"));
 
-  public GoogleHomePage(String pageUrl) {
-    super(pageUrl);
-  }
+    public GoogleHomePage(String baseUrl, String pagePath) {
+        super(baseUrl, pagePath);
+    }
 
-  public void enterText(String value) {
-    inputField.sendKeys(value, Keys.ENTER);
-  }
-
+    public void enterText(String value) {
+        inputField.sendKeys(value, Keys.ENTER);
+    }
 }

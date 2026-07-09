@@ -1,17 +1,26 @@
 package com.mystore.helpers;
 
 public class TestConfig {
-    public static String browser = "chrome";
-    public static String headless = "0";
-    public static String environment = "local";
+
+    private static String browser = "chrome";
+    private static String headless = "0";
+    private static String environment = "local";
 
     public static void initConfig() {
-        browser = System.getProperty("browser") == null ? "chrome" : System.getProperty("browser");
-        headless = System.getProperty("headless") == null ? "0" : System.getProperty("headless");
-        environment = System.getProperty("environment") == null ? "local" : System.getProperty("environment");
+        browser = System.getProperty("browser", "chrome");
+        headless = System.getProperty("headless", "0");
+        environment = System.getProperty("environment", "local");
+    }
+
+    public static String getBrowser() {
+        return browser;
+    }
+
+    public static String getEnvironment() {
+        return environment;
     }
 
     public static boolean isHeadless() {
-        return headless.contains("1");
+        return "1".equals(headless);
     }
 }

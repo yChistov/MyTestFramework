@@ -1,7 +1,7 @@
 package com.mystore.helpers;
 
-import org.apache.log4j.LogManager;
-import org.apache.log4j.Logger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
@@ -10,40 +10,41 @@ import static com.mystore.helpers.Driver.screenshot;
 
 public class TestListener implements ITestListener {
 
-    protected Logger logger = LogManager.getLogger("");
+    private static final Logger logger = LoggerFactory.getLogger(TestListener.class);
 
     @Override
-    public void onTestStart(ITestResult TestResult) {
-        logger.info(TestResult.getMethod().getMethodName() + " Started");
+    public void onTestStart(ITestResult result) {
+        logger.info("{} Started", result.getMethod().getMethodName());
     }
 
     @Override
-    public void onTestSuccess(ITestResult TestResult) {
-        logger.info(TestResult.getMethod().getMethodName() + " Passed");
+    public void onTestSuccess(ITestResult result) {
+        logger.info("{} Passed", result.getMethod().getMethodName());
     }
 
     @Override
-    public void onTestFailure(ITestResult TestResult) {
-        logger.info("Failed because of - " + TestResult.getThrowable());
+    public void onTestFailure(ITestResult result) {
+        logger.error("Failed: {} — {}", result.getMethod().getMethodName(), result.getThrowable().getMessage());
         screenshot();
     }
 
     @Override
-    public void onTestSkipped(ITestResult TestResult) {
-        logger.info("Skipped because of - " + TestResult.getThrowable());
+    public void onTestSkipped(ITestResult result) {
+        logger.warn("Skipped: {} — {}", result.getMethod().getMethodName(),
+                result.getThrowable() != null ? result.getThrowable().getMessage() : "no reason");
     }
 
     @Override
-    public void onTestFailedButWithinSuccessPercentage(ITestResult TestResult) {
+    public void onTestFailedButWithinSuccessPercentage(ITestResult result) {
     }
 
     @Override
-    public void onStart(ITestContext TestContext) {
-        logger.info("=========== Start: " + TestContext.getName() + "===============");
+    public void onStart(ITestContext context) {
+        logger.info("========== Start: {} ==========", context.getName());
     }
 
     @Override
-    public void onFinish(ITestContext TestContext) {
-        logger.info("=========== Finish: " + TestContext.getName() + " ===============");
+    public void onFinish(ITestContext context) {
+        logger.info("========== Finish: {} ==========", context.getName());
     }
 }

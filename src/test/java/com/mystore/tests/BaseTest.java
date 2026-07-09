@@ -3,10 +3,8 @@ package com.mystore.tests;
 import com.codeborne.selenide.logevents.SelenideLogger;
 import com.mystore.app.App;
 import io.qameta.allure.selenide.AllureSelenide;
-import org.apache.log4j.LogManager;
-import org.apache.log4j.Logger;
-import org.apache.log4j.PropertyConfigurator;
-import org.apache.log4j.xml.DOMConfigurator;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeClass;
@@ -25,9 +23,7 @@ public abstract class BaseTest {
         initDriver();
         app = new App();
         softAssert = new SoftAssert();
-        logger = LogManager.getLogger("");
-        DOMConfigurator.configure("src/main/resources/log4j.xml");
-        PropertyConfigurator.configure("src/main/resources/log4j.properties");
+        logger = LoggerFactory.getLogger(getClass());
         SelenideLogger.addListener(
                 "AllureSelenide", new AllureSelenide().screenshots(true).savePageSource(false));
     }

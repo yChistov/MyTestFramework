@@ -11,13 +11,11 @@ import static com.codeborne.selenide.Selenide.actions;
 public class ElmirPage extends BasePage {
 
     private final SelenideElement closePopup = $(By.cssSelector("#subscribe-close"));
-
     private final SelenideElement contactButton = $(By.cssSelector(".menulist .p2.submenu > a"));
-
     private final SelenideElement serviceButton = $(By.cssSelector(".p2.submenu li:nth-child(3) > a"));
 
-    public ElmirPage(String pageUrl) {
-        super(pageUrl);
+    public ElmirPage(String baseUrl, String pagePath) {
+        super(baseUrl, pagePath);
     }
 
     public void closePopup() {

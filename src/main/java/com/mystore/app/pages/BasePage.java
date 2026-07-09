@@ -8,28 +8,33 @@ import io.qameta.allure.Step;
 import static com.mystore.helpers.Driver.maximize;
 
 public abstract class BasePage {
-  protected String pageUrl;
 
-  public BasePage(String pageUrl) {
-    this.pageUrl = pageUrl;
-  }
+    private final String baseUrl;
+    private final String pagePath;
 
-  public void open() {
-    String url = Trim.rtrim(AppConfig.baseUrl, "/") + "/" + Trim.ltrim(pageUrl, "/");
-    Selenide.open(url);
-    maximize();
-  }
+    protected BasePage(String pagePath) {
+        this(AppConfig.HEROKUAPP_URL, pagePath);
+    }
 
-  @Step("username: {username} and password: {password}")
-  public void open(String username, String password) {
-    String auth = username + ":" + password + "@";
-    String authUrl =
-        "https://"
-            + auth
-            + Trim.ltrim(AppConfig.baseUrl, "https://")
-            + "/"
-            + Trim.ltrim(pageUrl, "/");
-    Selenide.open(authUrl);
-    maximize();
-  }
+    protected BasePage(String baseUrl, String pagePath) {
+        this.baseUrl = baseUrl;
+        this.pagePath = pagePath;
+    }
+
+    public void open() {
+        Selenide.open(buildUrl());
+        maximize();
+    }
+
+    @Step("username: {username} and password: {password}")
+    public void open(String username, String password) {
+        String auth = username + ":" + password + "@";
+        String url = baseUrl.replaceFirst("://", "://" + auth) + "/" + Trim.ltrim(pagePath, "/");
+        Selenide.open(url);
+        maximize();
+    }
+
+    private String buildUrl() {
+        return Trim.rtrim(baseUrl, "/") + "/" + Trim.ltrim(pagePath, "/");
+    }
 }
