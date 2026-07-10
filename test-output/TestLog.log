@@ -48,3 +48,368 @@ selenide.url: http://the-internet.herokuapp.com/login
 selenide.baseUrl: http://localhost:8080
 [INFO] 2024-12-26 20:33:08,699 [main]   onTestFailure - Failed because of - java.lang.IllegalStateException: No webdriver is bound to current thread: 1. You need to call open(url) first.
 [INFO] 2024-12-26 20:33:08,705 [main]   onFinish - =========== Finish: MyTestFramework ===============
+2026-07-10 15:15:34 INFO  [main] com.mystore.helpers.TestListener - ========== Start: Tests ==========
+2026-07-10 15:15:34 INFO  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - googleSearchTest Started
+2026-07-10 15:15:34 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - basicAuthTest Started
+2026-07-10 15:15:34 INFO  [TestNG-test-Tests-3] com.mystore.helpers.TestListener - serviceCenterTest Started
+2026-07-10 15:15:34 INFO  [TestNG-test-Tests-1] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 51 - let's create a new webdriver
+2026-07-10 15:15:34 INFO  [TestNG-test-Tests-2] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 52 - let's create a new webdriver
+2026-07-10 15:15:34 INFO  [TestNG-test-Tests-3] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 53 - let's create a new webdriver
+2026-07-10 15:15:34 INFO  [TestNG-test-Tests-1] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_51
+2026-07-10 15:15:34 INFO  [TestNG-test-Tests-2] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_52
+2026-07-10 15:15:34 INFO  [TestNG-test-Tests-3] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_53
+2026-07-10 15:15:35 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:15:35 INFO  [TestNG-test-Tests-3] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:15:35 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:15:35 INFO  [TestNG-test-Tests-3] i.g.bonigarcia.wdm.online.Downloader - Downloading https://storage.googleapis.com/chrome-for-testing-public/150.0.7871.115/win64/chromedriver-win64.zip
+2026-07-10 15:15:35 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.online.Downloader - Downloading https://storage.googleapis.com/chrome-for-testing-public/150.0.7871.115/win64/chromedriver-win64.zip
+2026-07-10 15:15:35 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.online.Downloader - Downloading https://storage.googleapis.com/chrome-for-testing-public/150.0.7871.115/win64/chromedriver-win64.zip
+2026-07-10 15:15:37 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.online.Downloader - Extracting driver from compressed file chromedriver-win64.zip
+2026-07-10 15:15:37 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.online.Downloader - Extracting driver from compressed file chromedriver-win64.zip
+2026-07-10 15:15:37 INFO  [TestNG-test-Tests-3] i.g.bonigarcia.wdm.online.Downloader - Extracting driver from compressed file chromedriver-win64.zip
+2026-07-10 15:15:37 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:15:38 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:15:38 INFO  [TestNG-test-Tests-3] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-3] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-1] c.c.s.d.CreateDriverCommand - Created webdriver in thread 51: ChromeDriver -> ChromeDriver: chrome on windows (72494f3b9424399427b30d7fd31719ee), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_51
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-3] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-3] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-3] c.c.s.d.CreateDriverCommand - Created webdriver in thread 53: ChromeDriver -> ChromeDriver: chrome on windows (e08581b7f2e2496f4952e5304f39d2f8), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_53
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-2] c.c.s.d.CreateDriverCommand - Created webdriver in thread 52: ChromeDriver -> ChromeDriver: chrome on windows (5c6af390ffc9c3b424345b97bb03118a), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_52
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@78bd71c3, webDriver=ChromeDriver: chrome on windows (72494f3b9424399427b30d7fd31719ee), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_51] in 51 [size=1]
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Add shutdown hook in 51 [size=1]
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-3] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@78bd71c3, webDriver=ChromeDriver: chrome on windows (e08581b7f2e2496f4952e5304f39d2f8), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_53] in 53 [size=2]
+2026-07-10 15:15:41 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@78bd71c3, webDriver=ChromeDriver: chrome on windows (5c6af390ffc9c3b424345b97bb03118a), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_52] in 52 [size=3]
+2026-07-10 15:15:46 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - basicAuthTest Passed
+2026-07-10 15:15:46 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - deleteButtonTest Started
+2026-07-10 15:15:47 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - deleteButtonTest Passed
+2026-07-10 15:15:47 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - dropDownTest Started
+2026-07-10 15:15:52 INFO  [TestNG-test-Tests-3] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\reports\tests
+2026-07-10 15:15:52 WARN  [TestNG-test-Tests-3] com.mystore.helpers.RetryAnalyzer - Retrying serviceCenterTest (attempt 2/2)
+2026-07-10 15:15:52 WARN  [TestNG-test-Tests-3] com.mystore.helpers.TestListener - Skipped: serviceCenterTest — Element should be clickable: interactable and enabled {#subscribe-close}
+Element: '<div id="subscribe-close" displayed:false></div>'
+Actual value: hidden, opacity=1
+Page source: file:/E:/Program%20Files/Frameworks/MyTestFramework/build/reports/tests/1783685752269.0.html
+Timeout: 10 s.
+2026-07-10 15:15:52 INFO  [TestNG-test-Tests-3] com.mystore.helpers.TestListener - serviceCenterTest Started
+2026-07-10 15:15:53 WARN  [TestNG-test-Tests-2] com.mystore.helpers.RetryAnalyzer - Retrying googleSearchTest (attempt 2/2)
+2026-07-10 15:15:53 WARN  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - Skipped: googleSearchTest — Element not found {#search}
+Expected: visible
+Page source: file:/E:/Program%20Files/Frameworks/MyTestFramework/build/reports/tests/1783685753126.1.html
+Timeout: 10 s.
+Caused by: NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#search"}
+2026-07-10 15:15:53 INFO  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - googleSearchTest Started
+2026-07-10 15:15:57 WARN  [TestNG-test-Tests-1] com.mystore.helpers.RetryAnalyzer - Retrying dropDownTest (attempt 2/2)
+2026-07-10 15:15:57 WARN  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - Skipped: dropDownTest — Element should have exact text "Option 1" {#dropdown}
+Element: '<select id="dropdown" type="select-one" value="1">    Please select an option
+    Option 1
+    Option 2
+  </select>'
+Actual value: text="    Please select an option
+    Option 1
+    Option 2
+  "
+Page source: file:/E:/Program%20Files/Frameworks/MyTestFramework/build/reports/tests/1783685757562.2.html
+Timeout: 10 s.
+2026-07-10 15:15:57 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - dropDownTest Started
+2026-07-10 15:16:02 ERROR [TestNG-test-Tests-3] com.mystore.helpers.TestListener - Failed: serviceCenterTest — Element should be clickable: interactable and enabled {#subscribe-close}
+Element: '<div id="subscribe-close" displayed:false></div>'
+Actual value: hidden, opacity=1
+Page source: file:/E:/Program%20Files/Frameworks/MyTestFramework/build/reports/tests/1783685762841.3.html
+Timeout: 10 s.
+2026-07-10 15:16:03 INFO  [TestNG-test-Tests-3] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_53
+2026-07-10 15:16:03 INFO  [TestNG-test-Tests-3] c.c.s.d.CloseDriverCommand - Close webdriver: 53 -> ChromeDriver: chrome on windows (e08581b7f2e2496f4952e5304f39d2f8)...
+2026-07-10 15:16:03 INFO  [TestNG-test-Tests-3] c.c.s.d.CloseDriverCommand - Closed webdriver 53 in 132 ms
+2026-07-10 15:16:03 INFO  [TestNG-test-Tests-3] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@78bd71c3, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_53] in 53 [size=2]
+2026-07-10 15:16:04 ERROR [TestNG-test-Tests-2] com.mystore.helpers.TestListener - Failed: googleSearchTest — Element not found {#search}
+Expected: visible
+Page source: file:/E:/Program%20Files/Frameworks/MyTestFramework/build/reports/tests/1783685764090.4.html
+Timeout: 10 s.
+Caused by: NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#search"}
+2026-07-10 15:16:04 INFO  [TestNG-test-Tests-2] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_52
+2026-07-10 15:16:04 INFO  [TestNG-test-Tests-2] c.c.s.d.CloseDriverCommand - Close webdriver: 52 -> ChromeDriver: chrome on windows (5c6af390ffc9c3b424345b97bb03118a)...
+2026-07-10 15:16:04 INFO  [TestNG-test-Tests-2] c.c.s.d.CloseDriverCommand - Closed webdriver 52 in 114 ms
+2026-07-10 15:16:04 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@78bd71c3, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_52] in 52 [size=1]
+2026-07-10 15:16:08 ERROR [TestNG-test-Tests-1] com.mystore.helpers.TestListener - Failed: dropDownTest — Element should have exact text "Option 1" {#dropdown}
+Element: '<select id="dropdown" type="select-one" value="1">    Please select an option
+    Option 1
+    Option 2
+  </select>'
+Actual value: text="    Please select an option
+    Option 1
+    Option 2
+  "
+Page source: file:/E:/Program%20Files/Frameworks/MyTestFramework/build/reports/tests/1783685768022.5.html
+Timeout: 10 s.
+2026-07-10 15:16:08 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Started
+2026-07-10 15:16:09 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Passed
+2026-07-10 15:16:09 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Started
+2026-07-10 15:16:10 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Passed
+2026-07-10 15:16:10 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - loginTest Started
+2026-07-10 15:16:11 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - loginTest Passed
+2026-07-10 15:16:11 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - shadowDomTest Started
+2026-07-10 15:16:11 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - shadowDomTest Passed
+2026-07-10 15:16:11 INFO  [TestNG-test-Tests-1] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_51
+2026-07-10 15:16:11 INFO  [TestNG-test-Tests-1] c.c.s.d.CloseDriverCommand - Close webdriver: 51 -> ChromeDriver: chrome on windows (72494f3b9424399427b30d7fd31719ee)...
+2026-07-10 15:16:14 INFO  [TestNG-test-Tests-1] c.c.s.d.CloseDriverCommand - Closed webdriver 51 in 3199 ms
+2026-07-10 15:16:14 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@78bd71c3, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685734767_34148_51] in 51 [size=0]
+2026-07-10 15:16:14 INFO  [main] com.mystore.helpers.TestListener - ========== Finish: Tests ==========
+2026-07-10 15:16:14 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 53 - nothing to close
+2026-07-10 15:16:14 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 51 - nothing to close
+2026-07-10 15:16:14 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 52 - nothing to close
+2026-07-10 15:16:15 INFO  [Thread-8] c.c.s.d.DisposablesRegistry - Run cleanup: size=0
+2026-07-10 15:16:15 INFO  [Thread-8] c.c.s.d.DisposablesRegistry - Finished cleanup
+2026-07-10 15:17:54 INFO  [main] com.mystore.helpers.TestListener - ========== Start: Tests ==========
+2026-07-10 15:17:54 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - basicAuthTest Started
+2026-07-10 15:17:54 INFO  [TestNG-test-Tests-3] com.mystore.helpers.TestListener - serviceCenterTest Started
+2026-07-10 15:17:54 INFO  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - googleSearchTest Started
+2026-07-10 15:17:54 INFO  [TestNG-test-Tests-2] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 51 - let's create a new webdriver
+2026-07-10 15:17:54 INFO  [TestNG-test-Tests-3] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 52 - let's create a new webdriver
+2026-07-10 15:17:54 INFO  [TestNG-test-Tests-1] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 50 - let's create a new webdriver
+2026-07-10 15:17:54 INFO  [TestNG-test-Tests-2] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_51
+2026-07-10 15:17:54 INFO  [TestNG-test-Tests-1] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_50
+2026-07-10 15:17:54 INFO  [TestNG-test-Tests-3] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_52
+2026-07-10 15:17:55 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:17:55 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:17:55 INFO  [TestNG-test-Tests-3] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:17:55 INFO  [TestNG-test-Tests-3] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:17:55 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:17:55 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-3] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-3] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-3] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-1] c.c.s.d.CreateDriverCommand - Created webdriver in thread 50: ChromeDriver -> ChromeDriver: chrome on windows (e061fe7ebc5e66b9c6d968db7f92c4e1), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_50
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-3] c.c.s.d.CreateDriverCommand - Created webdriver in thread 52: ChromeDriver -> ChromeDriver: chrome on windows (163e463ceb2b8e47519e47f60122c789), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_52
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-2] c.c.s.d.CreateDriverCommand - Created webdriver in thread 51: ChromeDriver -> ChromeDriver: chrome on windows (482c2d5a4eebdc075486f2579a9ade11), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_51
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@393c7405, webDriver=ChromeDriver: chrome on windows (e061fe7ebc5e66b9c6d968db7f92c4e1), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_50] in 50 [size=1]
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Add shutdown hook in 50 [size=1]
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-3] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@393c7405, webDriver=ChromeDriver: chrome on windows (163e463ceb2b8e47519e47f60122c789), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_52] in 52 [size=2]
+2026-07-10 15:17:56 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@393c7405, webDriver=ChromeDriver: chrome on windows (482c2d5a4eebdc075486f2579a9ade11), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_51] in 51 [size=3]
+2026-07-10 15:17:58 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - basicAuthTest Passed
+2026-07-10 15:17:58 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - deleteButtonTest Started
+2026-07-10 15:17:58 INFO  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - googleSearchTest Passed
+2026-07-10 15:17:58 INFO  [TestNG-test-Tests-2] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_51
+2026-07-10 15:17:58 INFO  [TestNG-test-Tests-2] c.c.s.d.CloseDriverCommand - Close webdriver: 51 -> ChromeDriver: chrome on windows (482c2d5a4eebdc075486f2579a9ade11)...
+2026-07-10 15:17:59 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - deleteButtonTest Passed
+2026-07-10 15:17:59 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - dropDownTest Started
+2026-07-10 15:17:59 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - dropDownTest Passed
+2026-07-10 15:17:59 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Started
+2026-07-10 15:18:00 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Passed
+2026-07-10 15:18:00 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Started
+2026-07-10 15:18:01 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Passed
+2026-07-10 15:18:01 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - loginTest Started
+2026-07-10 15:18:02 INFO  [TestNG-test-Tests-2] c.c.s.d.CloseDriverCommand - Closed webdriver 51 in 3189 ms
+2026-07-10 15:18:02 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@393c7405, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_51] in 51 [size=2]
+2026-07-10 15:18:02 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - loginTest Passed
+2026-07-10 15:18:02 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - shadowDomTest Started
+2026-07-10 15:18:02 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - shadowDomTest Passed
+2026-07-10 15:18:02 INFO  [TestNG-test-Tests-1] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_50
+2026-07-10 15:18:02 INFO  [TestNG-test-Tests-1] c.c.s.d.CloseDriverCommand - Close webdriver: 50 -> ChromeDriver: chrome on windows (e061fe7ebc5e66b9c6d968db7f92c4e1)...
+2026-07-10 15:18:06 INFO  [TestNG-test-Tests-1] c.c.s.d.CloseDriverCommand - Closed webdriver 50 in 3182 ms
+2026-07-10 15:18:06 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@393c7405, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_50] in 50 [size=1]
+2026-07-10 15:18:10 WARN  [TestNG-test-Tests-3] com.mystore.helpers.RetryAnalyzer - Retrying serviceCenterTest (attempt 2/2)
+2026-07-10 15:18:10 WARN  [TestNG-test-Tests-3] com.mystore.helpers.TestListener - Skipped: serviceCenterTest — Element should be visible {.menulist .p2.submenu > a}
+Element: '<a class="ml-a pa" displayed:false></a>'
+Actual value: hidden
+Page source: file:/E:/Program%20Files/Frameworks/MyTestFramework/build/reports/tests/1783685890114.0.html
+Timeout: 10 s.
+2026-07-10 15:18:10 INFO  [TestNG-test-Tests-3] com.mystore.helpers.TestListener - serviceCenterTest Started
+2026-07-10 15:18:23 ERROR [TestNG-test-Tests-3] com.mystore.helpers.TestListener - Failed: serviceCenterTest — Element should be visible {.menulist .p2.submenu > a}
+Element: '<a class="ml-a pa" displayed:false></a>'
+Actual value: hidden
+Page source: file:/E:/Program%20Files/Frameworks/MyTestFramework/build/reports/tests/1783685903574.1.html
+Timeout: 10 s.
+2026-07-10 15:18:23 INFO  [TestNG-test-Tests-3] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_52
+2026-07-10 15:18:23 INFO  [TestNG-test-Tests-3] c.c.s.d.CloseDriverCommand - Close webdriver: 52 -> ChromeDriver: chrome on windows (163e463ceb2b8e47519e47f60122c789)...
+2026-07-10 15:18:27 INFO  [TestNG-test-Tests-3] c.c.s.d.CloseDriverCommand - Closed webdriver 52 in 3201 ms
+2026-07-10 15:18:27 INFO  [TestNG-test-Tests-3] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@393c7405, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783685874918_3952_52] in 52 [size=0]
+2026-07-10 15:18:27 INFO  [main] com.mystore.helpers.TestListener - ========== Finish: Tests ==========
+2026-07-10 15:18:27 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 51 - nothing to close
+2026-07-10 15:18:27 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 50 - nothing to close
+2026-07-10 15:18:27 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 52 - nothing to close
+2026-07-10 15:18:27 INFO  [Thread-8] c.c.s.d.DisposablesRegistry - Run cleanup: size=0
+2026-07-10 15:18:27 INFO  [Thread-8] c.c.s.d.DisposablesRegistry - Finished cleanup
+2026-07-10 15:20:47 INFO  [main] com.mystore.helpers.TestListener - ========== Start: Tests ==========
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-3] com.mystore.helpers.TestListener - serviceCenterTest Started
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - basicAuthTest Started
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - googleSearchTest Started
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-3] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 55 - let's create a new webdriver
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-1] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 53 - let's create a new webdriver
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-2] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 54 - let's create a new webdriver
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-1] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_53
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-2] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_54
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-3] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_55
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-3] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-3] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:20:48 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-3] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-3] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-3] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-2] c.c.s.d.CreateDriverCommand - Created webdriver in thread 54: ChromeDriver -> ChromeDriver: chrome on windows (68f6714983b99dc11c4c78348bece61d), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_54
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-1] c.c.s.d.CreateDriverCommand - Created webdriver in thread 53: ChromeDriver -> ChromeDriver: chrome on windows (d87138ce1b461af1eee9dd16ee920d39), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_53
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-3] c.c.s.d.CreateDriverCommand - Created webdriver in thread 55: ChromeDriver -> ChromeDriver: chrome on windows (bdc004a5de2808cf09c6e34b867c8b76), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_55
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@5c7311d4, webDriver=ChromeDriver: chrome on windows (68f6714983b99dc11c4c78348bece61d), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_54] in 54 [size=1]
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Add shutdown hook in 54 [size=1]
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@5c7311d4, webDriver=ChromeDriver: chrome on windows (d87138ce1b461af1eee9dd16ee920d39), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_53] in 53 [size=2]
+2026-07-10 15:20:49 INFO  [TestNG-test-Tests-3] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@5c7311d4, webDriver=ChromeDriver: chrome on windows (bdc004a5de2808cf09c6e34b867c8b76), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_55] in 55 [size=3]
+2026-07-10 15:20:51 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - basicAuthTest Passed
+2026-07-10 15:20:51 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - deleteButtonTest Started
+2026-07-10 15:20:52 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - deleteButtonTest Passed
+2026-07-10 15:20:52 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - dropDownTest Started
+2026-07-10 15:20:52 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - dropDownTest Passed
+2026-07-10 15:20:52 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Started
+2026-07-10 15:20:53 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Passed
+2026-07-10 15:20:53 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Started
+2026-07-10 15:20:54 INFO  [TestNG-test-Tests-3] com.mystore.helpers.TestListener - serviceCenterTest Passed
+2026-07-10 15:20:54 INFO  [TestNG-test-Tests-3] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_55
+2026-07-10 15:20:54 INFO  [TestNG-test-Tests-3] c.c.s.d.CloseDriverCommand - Close webdriver: 55 -> ChromeDriver: chrome on windows (bdc004a5de2808cf09c6e34b867c8b76)...
+2026-07-10 15:20:54 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Passed
+2026-07-10 15:20:54 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - loginTest Started
+2026-07-10 15:20:55 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - loginTest Passed
+2026-07-10 15:20:55 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - shadowDomTest Started
+2026-07-10 15:20:55 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - shadowDomTest Passed
+2026-07-10 15:20:55 INFO  [TestNG-test-Tests-1] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_53
+2026-07-10 15:20:55 INFO  [TestNG-test-Tests-1] c.c.s.d.CloseDriverCommand - Close webdriver: 53 -> ChromeDriver: chrome on windows (d87138ce1b461af1eee9dd16ee920d39)...
+2026-07-10 15:20:55 INFO  [TestNG-test-Tests-1] c.c.s.d.CloseDriverCommand - Closed webdriver 53 in 114 ms
+2026-07-10 15:20:55 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@5c7311d4, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_53] in 53 [size=2]
+2026-07-10 15:20:57 INFO  [TestNG-test-Tests-3] c.c.s.d.CloseDriverCommand - Closed webdriver 55 in 3189 ms
+2026-07-10 15:20:57 INFO  [TestNG-test-Tests-3] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@5c7311d4, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_55] in 55 [size=1]
+2026-07-10 15:21:00 WARN  [TestNG-test-Tests-2] com.mystore.helpers.RetryAnalyzer - Retrying googleSearchTest (attempt 2/2)
+2026-07-10 15:21:00 WARN  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - Skipped: googleSearchTest — webdriver should have url containing search?q=google
+Actual value: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dgoogle%26sca_esv%3D4d9cd7510fd4540a%26source%3Dhp%26ei%3DruNQaviUNJj8p84PorDUqAY%26iflsig%3DABILxe8AAAAAalDxvjYVEZRHpCKJp1VpOnNZxFRRzfc2%26ved%3D0ahUKEwj4o6uxjMiVAxUY_skDHSIYFWUQ4dUDCB4%26uact%3D5%26oq%3Dgoogle%26gs_lp%3DEgdnd3Mtd2l6IgZnb29nbGVIB1AAWAZwAHgAkAEAmAEAoAEAqgEAuAEDyAEA-AEBmAIAoAIAmAMAkgcAoAcAsgcAuAcAwgcAyAcAgAgB%26sclient%3Dgws-wiz%26sei%3Dr-NQavbXJeXMp84P4c26sQo&q=EgSwZBjwGK_Hw9IGIjAWcEdHnsqe4UryiFoV3yhoHTWKEL9XmrXhKbqhtN-3RNxVFnBpH1DThZLOJ9XcFCsyAVJaAUM
+Page source: file:/E:/Program%20Files/Frameworks/MyTestFramework/build/reports/tests/1783686060564.0.html
+Timeout: 10 s.
+2026-07-10 15:21:00 INFO  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - googleSearchTest Started
+2026-07-10 15:21:11 ERROR [TestNG-test-Tests-2] com.mystore.helpers.TestListener - Failed: googleSearchTest — webdriver should have url containing search?q=google
+Actual value: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dgoogle%26sca_esv%3D4d9cd7510fd4540a%26source%3Dhp%26ei%3DuuNQatqAB9jGp84Ps_TzgQg%26iflsig%3DABILxe8AAAAAalDxym87B4Y7WiAJhttXPeTbrAoafplB%26sei%3DuuNQarLQLru3wN4Pur6hmA8&q=EgSwZBjwGLvHw9IGIjDlRrG7D6h9VoFIB15k9YYoALQcoOIx1gdQWL0i7vu53XRSrnpAQYZ3LrW8llscMv0yAVJaAUM
+Page source: file:/E:/Program%20Files/Frameworks/MyTestFramework/build/reports/tests/1783686071716.1.html
+Timeout: 10 s.
+2026-07-10 15:21:11 INFO  [TestNG-test-Tests-2] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_54
+2026-07-10 15:21:11 INFO  [TestNG-test-Tests-2] c.c.s.d.CloseDriverCommand - Close webdriver: 54 -> ChromeDriver: chrome on windows (68f6714983b99dc11c4c78348bece61d)...
+2026-07-10 15:21:11 INFO  [TestNG-test-Tests-2] c.c.s.d.CloseDriverCommand - Closed webdriver 54 in 112 ms
+2026-07-10 15:21:11 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@5c7311d4, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686048080_13308_54] in 54 [size=0]
+2026-07-10 15:21:11 INFO  [main] com.mystore.helpers.TestListener - ========== Finish: Tests ==========
+2026-07-10 15:21:11 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 54 - nothing to close
+2026-07-10 15:21:11 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 53 - nothing to close
+2026-07-10 15:21:11 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 55 - nothing to close
+2026-07-10 15:21:12 INFO  [Thread-8] c.c.s.d.DisposablesRegistry - Run cleanup: size=0
+2026-07-10 15:21:12 INFO  [Thread-8] c.c.s.d.DisposablesRegistry - Finished cleanup
+2026-07-10 15:22:22 INFO  [main] com.mystore.helpers.TestListener - ========== Start: Tests ==========
+2026-07-10 15:22:22 INFO  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - serviceCenterTest Started
+2026-07-10 15:22:22 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - basicAuthTest Started
+2026-07-10 15:22:22 INFO  [TestNG-test-Tests-2] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 52 - let's create a new webdriver
+2026-07-10 15:22:22 INFO  [TestNG-test-Tests-1] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 51 - let's create a new webdriver
+2026-07-10 15:22:22 INFO  [TestNG-test-Tests-2] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686142613_15748_52
+2026-07-10 15:22:22 INFO  [TestNG-test-Tests-1] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686142613_15748_51
+2026-07-10 15:22:22 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:22:22 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:22:22 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:22:22 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:22:23 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:22:23 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:22:23 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:22:23 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:22:23 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:22:23 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:22:23 INFO  [TestNG-test-Tests-1] c.c.s.d.CreateDriverCommand - Created webdriver in thread 51: ChromeDriver -> ChromeDriver: chrome on windows (3663b8e23df2de0f8da4c260898caf7e), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686142613_15748_51
+2026-07-10 15:22:23 INFO  [TestNG-test-Tests-2] c.c.s.d.CreateDriverCommand - Created webdriver in thread 52: ChromeDriver -> ChromeDriver: chrome on windows (03931aacc96c28ce5fd656a28677b69a), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686142613_15748_52
+2026-07-10 15:22:23 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@a35098e, webDriver=ChromeDriver: chrome on windows (3663b8e23df2de0f8da4c260898caf7e), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686142613_15748_51] in 51 [size=1]
+2026-07-10 15:22:23 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Add shutdown hook in 51 [size=1]
+2026-07-10 15:22:23 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@a35098e, webDriver=ChromeDriver: chrome on windows (03931aacc96c28ce5fd656a28677b69a), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686142613_15748_52] in 52 [size=2]
+2026-07-10 15:22:26 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - basicAuthTest Passed
+2026-07-10 15:22:26 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - deleteButtonTest Started
+2026-07-10 15:22:27 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - deleteButtonTest Passed
+2026-07-10 15:22:27 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - dropDownTest Started
+2026-07-10 15:22:27 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - dropDownTest Passed
+2026-07-10 15:22:27 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Started
+2026-07-10 15:22:28 INFO  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - serviceCenterTest Passed
+2026-07-10 15:22:28 INFO  [TestNG-test-Tests-2] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686142613_15748_52
+2026-07-10 15:22:28 INFO  [TestNG-test-Tests-2] c.c.s.d.CloseDriverCommand - Close webdriver: 52 -> ChromeDriver: chrome on windows (03931aacc96c28ce5fd656a28677b69a)...
+2026-07-10 15:22:28 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Passed
+2026-07-10 15:22:28 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Started
+2026-07-10 15:22:30 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Passed
+2026-07-10 15:22:30 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - loginTest Started
+2026-07-10 15:22:31 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - loginTest Passed
+2026-07-10 15:22:31 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - shadowDomTest Started
+2026-07-10 15:22:31 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - shadowDomTest Passed
+2026-07-10 15:22:31 INFO  [TestNG-test-Tests-1] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686142613_15748_51
+2026-07-10 15:22:31 INFO  [TestNG-test-Tests-1] c.c.s.d.CloseDriverCommand - Close webdriver: 51 -> ChromeDriver: chrome on windows (3663b8e23df2de0f8da4c260898caf7e)...
+2026-07-10 15:22:31 INFO  [TestNG-test-Tests-1] c.c.s.d.CloseDriverCommand - Closed webdriver 51 in 128 ms
+2026-07-10 15:22:31 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@a35098e, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686142613_15748_51] in 51 [size=1]
+2026-07-10 15:22:32 INFO  [TestNG-test-Tests-2] c.c.s.d.CloseDriverCommand - Closed webdriver 52 in 3981 ms
+2026-07-10 15:22:32 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@a35098e, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686142613_15748_52] in 52 [size=0]
+2026-07-10 15:22:32 INFO  [main] com.mystore.helpers.TestListener - ========== Finish: Tests ==========
+2026-07-10 15:22:32 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 52 - nothing to close
+2026-07-10 15:22:32 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 51 - nothing to close
+2026-07-10 15:22:32 INFO  [Thread-6] c.c.s.d.DisposablesRegistry - Run cleanup: size=0
+2026-07-10 15:22:32 INFO  [Thread-6] c.c.s.d.DisposablesRegistry - Finished cleanup
+2026-07-10 15:28:24 INFO  [main] com.mystore.helpers.TestListener - ========== Start: Tests ==========
+2026-07-10 15:28:24 INFO  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - serviceCenterTest Started
+2026-07-10 15:28:24 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - basicAuthTest Started
+2026-07-10 15:28:24 INFO  [TestNG-test-Tests-2] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 50 - let's create a new webdriver
+2026-07-10 15:28:24 INFO  [TestNG-test-Tests-1] c.c.s.WebDriverThreadLocalContainer - No webdriver is bound to current thread: 49 - let's create a new webdriver
+2026-07-10 15:28:24 INFO  [TestNG-test-Tests-2] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686504903_11652_50
+2026-07-10 15:28:24 INFO  [TestNG-test-Tests-1] c.codeborne.selenide.impl.FileHelper - Creating folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686504903_11652_49
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 150.0.7871.115 (resolved driver for Chrome 150)
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-1] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-2] i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\miste\.cache\selenium\chromedriver\win64\150.0.7871.115\chromedriver.exe
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - BrowserName=chrome Version=150.0.7871.115 Platform=windows
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - Selenide v. 7.5.1
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-2] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-1] c.c.s.webdriver.WebDriverFactory - Selenium WebDriver v. 4.25.0 build revision: 8a8aea2337
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-2] c.c.s.d.CreateDriverCommand - Created webdriver in thread 50: ChromeDriver -> ChromeDriver: chrome on windows (f7556cad1d2929116524f2aed585d824), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686504903_11652_50
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-1] c.c.s.d.CreateDriverCommand - Created webdriver in thread 49: ChromeDriver -> ChromeDriver: chrome on windows (0b229131426a158f67f9c062b424c28a), downloadsFolder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686504903_11652_49
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@178f8454, webDriver=ChromeDriver: chrome on windows (f7556cad1d2929116524f2aed585d824), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686504903_11652_50] in 50 [size=1]
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Add shutdown hook in 50 [size=1]
+2026-07-10 15:28:25 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Register WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@178f8454, webDriver=ChromeDriver: chrome on windows (0b229131426a158f67f9c062b424c28a), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686504903_11652_49] in 49 [size=2]
+2026-07-10 15:28:28 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - basicAuthTest Passed
+2026-07-10 15:28:28 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - deleteButtonTest Started
+2026-07-10 15:28:28 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - deleteButtonTest Passed
+2026-07-10 15:28:28 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - dropDownTest Started
+2026-07-10 15:28:28 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - dropDownTest Passed
+2026-07-10 15:28:28 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Started
+2026-07-10 15:28:29 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Passed
+2026-07-10 15:28:30 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Started
+2026-07-10 15:28:30 INFO  [TestNG-test-Tests-2] com.mystore.helpers.TestListener - serviceCenterTest Passed
+2026-07-10 15:28:30 INFO  [TestNG-test-Tests-2] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686504903_11652_50
+2026-07-10 15:28:30 INFO  [TestNG-test-Tests-2] c.c.s.d.CloseDriverCommand - Close webdriver: 50 -> ChromeDriver: chrome on windows (f7556cad1d2929116524f2aed585d824)...
+2026-07-10 15:28:30 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - invalidLoginTest Passed
+2026-07-10 15:28:30 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - loginTest Started
+2026-07-10 15:28:31 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - loginTest Passed
+2026-07-10 15:28:31 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - shadowDomTest Started
+2026-07-10 15:28:31 INFO  [TestNG-test-Tests-1] com.mystore.helpers.TestListener - shadowDomTest Passed
+2026-07-10 15:28:31 INFO  [TestNG-test-Tests-1] c.codeborne.selenide.impl.FileHelper - Deleted empty folder: E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686504903_11652_49
+2026-07-10 15:28:31 INFO  [TestNG-test-Tests-1] c.c.s.d.CloseDriverCommand - Close webdriver: 49 -> ChromeDriver: chrome on windows (0b229131426a158f67f9c062b424c28a)...
+2026-07-10 15:28:33 INFO  [TestNG-test-Tests-2] c.c.s.d.CloseDriverCommand - Closed webdriver 50 in 3160 ms
+2026-07-10 15:28:33 INFO  [TestNG-test-Tests-2] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@178f8454, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686504903_11652_50] in 50 [size=1]
+2026-07-10 15:28:34 INFO  [TestNG-test-Tests-1] c.c.s.d.CloseDriverCommand - Closed webdriver 49 in 3034 ms
+2026-07-10 15:28:34 INFO  [TestNG-test-Tests-1] c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=com.codeborne.selenide.ThreadLocalSelenideConfig@178f8454, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=E:\Program Files\Frameworks\MyTestFramework\build\downloads\1783686504903_11652_49] in 49 [size=0]
+2026-07-10 15:28:34 INFO  [main] com.mystore.helpers.TestListener - ========== Finish: Tests ==========
+2026-07-10 15:28:34 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 50 - nothing to close
+2026-07-10 15:28:34 INFO  [Dead threads watchdog] c.c.s.impl.DeadThreadsWatchdog - No webdriver found for thread: 49 - nothing to close
+2026-07-10 15:28:34 INFO  [Thread-6] c.c.s.d.DisposablesRegistry - Run cleanup: size=0
+2026-07-10 15:28:34 INFO  [Thread-6] c.c.s.d.DisposablesRegistry - Finished cleanup

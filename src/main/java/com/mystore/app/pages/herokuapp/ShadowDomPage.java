@@ -1,22 +1,22 @@
 package com.mystore.app.pages.herokuapp;
 
 import com.codeborne.selenide.SelenideElement;
-import com.mystore.app.pages.BasePage;
 
+import static com.codeborne.selenide.Condition.exactText;
 import static com.codeborne.selenide.Selectors.shadowCss;
 import static com.codeborne.selenide.Selenide.$;
 
-public class ShadowDomPage extends BasePage {
+public class ShadowDomPage extends HerokuBasePage<ShadowDomPage> {
 
-  public ShadowDomPage(String pageUrl) {
-    super(pageUrl);
-  }
+    private final SelenideElement paragraph =
+            $(shadowCss("p > slot", "#content > my-paragraph:nth-child(4)"));
 
-  public SelenideElement getElement() {
-    return $(shadowCss("p > slot", "#content > my-paragraph:nth-child(4)"));
-  }
+    public ShadowDomPage() {
+        super("/shadowdom");
+    }
 
-  public String getText() {
-    return getElement().getText();
-  }
+    public ShadowDomPage shouldHaveText(String expectedText) {
+        paragraph.shouldHave(exactText(expectedText));
+        return this;
+    }
 }

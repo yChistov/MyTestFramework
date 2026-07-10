@@ -1,20 +1,17 @@
 package com.mystore.tests;
 
-import com.mystore.helpers.TestListener;
+import com.mystore.app.pages.elmir.ElmirPage;
 import io.qameta.allure.Description;
-import io.qameta.allure.Step;
-import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
-@Listeners(TestListener.class)
 public class ElmirTests extends BaseTest {
 
-    @Step
-    @Test(priority = 7)
-    @Description(value = "Service center navigation check")
+    @Test
+    @Description("Service center navigation opens the service centers page")
     public void serviceCenterTest() {
-        app.elmirPage.open();
-        app.elmirPage.closePopup();
-        app.elmirPage.clickOnServiceButton();
+        new ElmirPage().open()
+                .closeSubscriptionPopupIfPresent()
+                .openServiceCenters()
+                .shouldBeOnServiceCentersPage();
     }
 }

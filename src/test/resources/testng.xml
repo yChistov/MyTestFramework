@@ -1,14 +1,19 @@
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
 
-<suite name="SelenideAutoTests" verbose="1">
+<suite name="SelenideAutoTests" verbose="1" parallel="classes" thread-count="3">
 
     <listeners>
         <listener class-name="com.mystore.helpers.TestListener"/>
+        <listener class-name="com.mystore.helpers.RetryTransformer"/>
     </listeners>
 
     <test name="Tests">
         <classes>
-            <class name="com.mystore.tests.HerokuAppTests" />
+            <class name="com.mystore.tests.HerokuAppTests"/>
+            <!-- GoogleTests is quarantined: Google serves a CAPTCHA (/sorry) page to automated
+                 browsers, so the test fails for environment reasons, not product reasons.
+                 Run it on demand with: mvn test -Dsurefire.suiteXmlFiles= -Dtest=GoogleTests -->
+            <class name="com.mystore.tests.ElmirTests"/>
         </classes>
     </test>
 

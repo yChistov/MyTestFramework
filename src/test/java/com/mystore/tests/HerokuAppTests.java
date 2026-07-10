@@ -1,65 +1,76 @@
 package com.mystore.tests;
 
-import com.mystore.helpers.TestListener;
+import com.mystore.app.pages.herokuapp.AddAndRemovePage;
+import com.mystore.app.pages.herokuapp.BasicAuthPage;
+import com.mystore.app.pages.herokuapp.DropDownPage;
+import com.mystore.app.pages.herokuapp.LoginPage;
+import com.mystore.app.pages.herokuapp.ShadowDomPage;
 import io.qameta.allure.Description;
-import io.qameta.allure.Step;
-import org.testng.annotations.Listeners;
+import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
-import static org.hamcrest.MatcherAssert.assertThat;
-import static org.hamcrest.Matchers.equalTo;
-import static org.hamcrest.Matchers.is;
-
-@Listeners(TestListener.class)
 public class HerokuAppTests extends BaseTest {
 
     private static final String WELCOME_TEXT = "Welcome to the Secure Area. When you are done click logout below.";
     private static final String BASIC_AUTH_TEXT = "Congratulations! You must have the proper credentials.";
-    private static final String VALUE_OPTION = "Option 1";
+    private static final String OPTION_1 = "Option 1";
     private static final int NUMBER_OF_BUTTON_CLICKS = 5;
-    private static final String SOME_TEXT = "My default text";
+    private static final String SHADOW_DOM_TEXT = "My default text";
 
-    @Step
-    @Test(priority = 1)
-    @Description(value = "Login with correct credentials")
+    @Test
+    @Description("Login with correct credentials")
     public void loginTest() {
-        app.loginPage.open();
-        app.loginPage.login("tomsmith", "SuperSecretPassword!");
-        assertThat(app.loginPage.getWelcomeText(), equalTo(WELCOME_TEXT));
+        new LoginPage().open()
+                .login(config.herokuUsername(), config.herokuPassword())
+                .shouldShowWelcome(WELCOME_TEXT);
     }
 
-    @Step
-    @Test(priority = 2)
-    @Description(value = "Added and deleted new button")
+    @DataProvider(name = "invalidCredentials")
+    public Object[][] invalidCredentials() {
+        return new Object[][]{
+                {"wrongUser", config.herokuPassword(), "Your username is invalid!"},
+                {config.herokuUsername(), "wrongPassword", "Your password is invalid!"},
+        };
+    }
+
+    @Test(dataProvider = "invalidCredentials")
+    @Description("Login with invalid credentials shows an error")
+    public void invalidLoginTest(String username, String password, String expectedError) {
+        new LoginPage().open()
+                .loginExpectingError(username, password)
+                .shouldShowError(expectedError);
+    }
+
+    @Test
+    @Description("Added buttons can all be deleted")
     public void deleteButtonTest() {
-        app.addAndRemovePage.open();
-        app.addAndRemovePage.clickOnAddButton(NUMBER_OF_BUTTON_CLICKS);
-        app.addAndRemovePage.clickOnDeleteButton();
-        assertThat(app.addAndRemovePage.getDeleteElementsSize(), is(0));
+        new AddAndRemovePage().open()
+                .addButtons(NUMBER_OF_BUTTON_CLICKS)
+                .shouldHaveDeleteButtons(NUMBER_OF_BUTTON_CLICKS)
+                .removeAllButtons()
+                .shouldHaveDeleteButtons(0);
     }
 
-    @Step
-    @Test(priority = 3)
-    @Description(value = "Login with correct credentials into url")
+    @Test
+    @Description("Basic auth via URL credentials")
     public void basicAuthTest() {
-        app.basicAuthPage.open("admin", "admin");
-        assertThat(app.basicAuthPage.getBasicAuth(), equalTo(BASIC_AUTH_TEXT));
+        new BasicAuthPage()
+                .openWithBasicAuth(config.basicAuthUsername(), config.basicAuthPassword())
+                .shouldShowMessage(BASIC_AUTH_TEXT);
     }
 
-    @Step
-    @Test(priority = 4)
-    @Description(value = "Choose option from dropdown")
+    @Test
+    @Description("Choose option from dropdown")
     public void dropDownTest() {
-        app.dropDownPage.open();
-        app.dropDownPage.selectOptionByValue(VALUE_OPTION);
-        assertThat(app.dropDownPage.getText(), equalTo(VALUE_OPTION));
+        new DropDownPage().open()
+                .selectOption(OPTION_1)
+                .shouldHaveSelectedOption(OPTION_1);
     }
 
-    @Step
-    @Test(priority = 5)
-    @Description(value = "Shadow DOM check")
+    @Test
+    @Description("Shadow DOM content is readable")
     public void shadowDomTest() {
-        app.shadowDomPage.open();
-        assertThat(app.shadowDomPage.getText(), equalTo(SOME_TEXT));
+        new ShadowDomPage().open()
+                .shouldHaveText(SHADOW_DOM_TEXT);
     }
 }

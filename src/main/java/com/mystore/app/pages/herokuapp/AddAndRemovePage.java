@@ -2,35 +2,34 @@ package com.mystore.app.pages.herokuapp;
 
 import com.codeborne.selenide.ElementsCollection;
 import com.codeborne.selenide.SelenideElement;
-import com.mystore.app.pages.BasePage;
 
 import java.util.stream.IntStream;
 
+import static com.codeborne.selenide.CollectionCondition.size;
 import static com.codeborne.selenide.Selenide.$;
 import static com.codeborne.selenide.Selenide.$$;
 
-public class AddAndRemovePage extends BasePage {
+public class AddAndRemovePage extends HerokuBasePage<AddAndRemovePage> {
 
-  private final SelenideElement addElementBtn = $(".example button");
-  private final ElementsCollection deleteBtnList = $$("#elements .added-manually");
+    private final SelenideElement addElementBtn = $(".example button");
+    private final ElementsCollection deleteBtnList = $$("#elements .added-manually");
 
-  public AddAndRemovePage(String pageUrl) {
-    super(pageUrl);
-  }
+    public AddAndRemovePage() {
+        super("/add_remove_elements/");
+    }
 
-  public void clickOnAddButton(int number) {
-    IntStream.range(0, number)
-        .forEach(
-            i -> {
-              addElementBtn.click();
-            });
-  }
+    public AddAndRemovePage addButtons(int number) {
+        IntStream.range(0, number).forEach(i -> addElementBtn.click());
+        return this;
+    }
 
-  public void clickOnDeleteButton() {
-    deleteBtnList.forEach(SelenideElement::click);
-  }
+    public AddAndRemovePage removeAllButtons() {
+        deleteBtnList.forEach(SelenideElement::click);
+        return this;
+    }
 
-  public int getDeleteElementsSize() {
-    return deleteBtnList.size();
-  }
+    public AddAndRemovePage shouldHaveDeleteButtons(int expectedCount) {
+        deleteBtnList.shouldHave(size(expectedCount));
+        return this;
+    }
 }

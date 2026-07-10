@@ -1,29 +1,42 @@
 package com.mystore.app.pages.elmir;
 
-import com.codeborne.selenide.Condition;
 import com.codeborne.selenide.SelenideElement;
 import com.mystore.app.pages.BasePage;
-import org.openqa.selenium.By;
+import com.mystore.helpers.TestConfig;
 
+import java.time.Duration;
+
+import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selenide.$;
-import static com.codeborne.selenide.Selenide.actions;
+import static com.codeborne.selenide.Selenide.webdriver;
+import static com.codeborne.selenide.WebDriverConditions.urlContaining;
 
-public class ElmirPage extends BasePage {
+public class ElmirPage extends BasePage<ElmirPage> {
 
-    private final SelenideElement closePopup = $(By.cssSelector("#subscribe-close"));
-    private final SelenideElement contactButton = $(By.cssSelector(".menulist .p2.submenu > a"));
-    private final SelenideElement serviceButton = $(By.cssSelector(".p2.submenu li:nth-child(3) > a"));
+    private final SelenideElement closePopup = $("#subscribe-close");
+    // Visible "Сервисный центр" tile on the homepage. The old path (hover over the
+    // "Покупателям" header menu) broke when the site restructured its navigation.
+    private final SelenideElement serviceCenterLink = $("a.priority-item[href*='service.elmir.ua']");
 
-    public ElmirPage(String baseUrl, String pagePath) {
-        super(baseUrl, pagePath);
+    public ElmirPage() {
+        super(TestConfig.get().elmirUrl(), "/");
     }
 
-    public void closePopup() {
-        closePopup.click();
+    public ElmirPage closeSubscriptionPopupIfPresent() {
+        // The subscription popup appears intermittently, so its absence is not a failure
+        if (closePopup.is(visible, Duration.ofSeconds(3))) {
+            closePopup.click();
+        }
+        return this;
     }
 
-    public void clickOnServiceButton() {
-        contactButton.shouldBe(Condition.visible);
-        actions().moveToElement(contactButton).moveToElement(serviceButton).click(serviceButton).build().perform();
+    public ElmirPage openServiceCenters() {
+        serviceCenterLink.click();
+        return this;
+    }
+
+    public ElmirPage shouldBeOnServiceCentersPage() {
+        webdriver().shouldHave(urlContaining("service.elmir.ua"));
+        return this;
     }
 }

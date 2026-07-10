@@ -6,6 +6,7 @@ import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
 
+import static com.mystore.helpers.Driver.isDriverStarted;
 import static com.mystore.helpers.Driver.screenshot;
 
 public class TestListener implements ITestListener {
@@ -25,7 +26,11 @@ public class TestListener implements ITestListener {
     @Override
     public void onTestFailure(ITestResult result) {
         logger.error("Failed: {} — {}", result.getMethod().getMethodName(), result.getThrowable().getMessage());
-        screenshot();
+        // If the failure was "browser never started / already dead", taking a screenshot
+        // would itself throw and mask the real failure
+        if (isDriverStarted()) {
+            screenshot();
+        }
     }
 
     @Override
