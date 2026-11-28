@@ -24,6 +24,18 @@ Opera works only on Selenoid with an Opera image; the official Selenium Grid has
 
 Allure report: `allure serve target/allure-results`
 
+## Tests
+
+- `com.mystore.tests.forms`: every HTML form on https://the-internet.herokuapp.com
+  (login/2FA/forgot password, form validation, large form, checkboxes, radios, read-only,
+  key presses, dynamic controls, date pickers, file upload, modal dialog, shadow DOM rating,
+  slow API, WebSocket echo, chat). Page objects: `com.mystore.app.pages.herokuapp`.
+- `HerokuAppTests`, `ElmirTests`; `GoogleTests` is quarantined (Google CAPTCHA).
+
+Browser options shared by local and remote runs live in `core/BrowserOptions`: Chrome's
+password manager and Firefox's form history are off, because their popups swallow
+keyboard input after a login (later `setValue()` calls leave fields empty).
+
 ## Infrastructure (Docker Desktop)
 
 - `E:\Docker\Selenide`: Selenium Grid (hub + Chrome + Firefox). Grid UI http://localhost:4444/ui,

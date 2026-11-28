@@ -14,6 +14,13 @@
                  browsers, so the test fails for environment reasons, not product reasons.
                  Run it on demand with: mvn test -Dsurefire.suiteXmlFiles= -Dtest=GoogleTests -->
             <class name="com.mystore.tests.ElmirTests"/>
+            <!-- Every form on the-internet.herokuapp.com -->
+            <class name="com.mystore.tests.forms.AuthFormsTests"/>
+            <class name="com.mystore.tests.forms.FormValidationTests"/>
+            <class name="com.mystore.tests.forms.LargeFormTests"/>
+            <class name="com.mystore.tests.forms.InputFormsTests"/>
+            <class name="com.mystore.tests.forms.DialogAndUploadFormsTests"/>
+            <class name="com.mystore.tests.forms.AsyncFormsTests"/>
         </classes>
     </test>
 
