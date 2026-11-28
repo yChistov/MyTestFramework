@@ -40,4 +40,5 @@ Pipeline from this repo's `Jenkinsfile`: `mvn clean test` against the Grid
 and the Allure report (link "Allure Report" on the build page). Test failures make the build
 UNSTABLE, not FAILED.
 
-Parameters: `BRANCH`, `browser`, `environment`, `remoteUrl`, `selenoid`, `headless`, `suite`.
+Parameters: `BRANCH`, `browser`, `remoteUrl`, `selenoid`, `headless`, `suite`.
+Always runs with `environment=remote`: the Jenkins container has no browsers.
