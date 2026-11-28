@@ -4,8 +4,9 @@ import com.codeborne.selenide.Configuration;
 import com.codeborne.selenide.Selenide;
 import com.codeborne.selenide.WebDriverRunner;
 import com.mystore.core.LocalDriverProvider;
-import com.mystore.core.SelenoidDriverProvider;
+import com.mystore.core.RemoteDriverProvider;
 import io.qameta.allure.Allure;
+import io.qameta.allure.AttachmentOptions;
 import org.openqa.selenium.Cookie;
 import org.openqa.selenium.Dimension;
 import org.openqa.selenium.OutputType;
@@ -29,7 +30,7 @@ public class Driver {
         Configuration.browserSize = "1920x1080";
         Configuration.browser = switch (config.environment()) {
             case LOCAL -> LocalDriverProvider.class.getName();
-            case REMOTE -> SelenoidDriverProvider.class.getName();
+            case REMOTE -> RemoteDriverProvider.class.getName();
         };
     }
 
@@ -88,7 +89,7 @@ public class Driver {
 
     public static byte[] screenshot() {
         byte[] bytes = ((TakesScreenshot) currentDriver()).getScreenshotAs(OutputType.BYTES);
-        Allure.addAttachment("screenshot", "image/png", new ByteArrayInputStream(bytes), "png");
+        Allure.attachment("screenshot", "image/png", new ByteArrayInputStream(bytes), AttachmentOptions.withFileExtension("png"));
         return bytes;
     }
 }

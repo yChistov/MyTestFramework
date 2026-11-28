@@ -59,16 +59,18 @@ public final class TestConfig {
     public String remoteUrl() {
         // "selenoid.url" is the legacy property name, still accepted for old CI jobs
         String legacy = System.getProperty("selenoid.url");
-        return value("remote.url", legacy != null ? legacy : "http://localhost:8080/wd/hub");
+        return value("remote.url", legacy != null ? legacy : "http://localhost:4444/wd/hub");
     }
 
+    /** true = remote hub is Selenoid (adds selenoid:options), false = Selenium Grid. */
+    public boolean remoteSelenoid() {
+        return Boolean.parseBoolean(value("remote.selenoid", "false"));
+    }
+
+    /** Blank = any version the remote node offers. */
     public String remoteBrowserVersion(Browser browser) {
         String key = "remote.browser.version." + browser.name().toLowerCase(Locale.ROOT);
-        return value(key, switch (browser) {
-            case CHROME -> "128.0";
-            case FIREFOX -> "125.0";
-            case OPERA -> "opera-109.0";
-        });
+        return value(key, browser == Browser.OPERA ? "opera-109.0" : "").trim();
     }
 
     public String googleUrl() {
