@@ -19,7 +19,6 @@
         <allure.version>3.1.1</allure.version>
         <slf4j.version>2.0.20</slf4j.version>
         <logback.version>1.6.8</logback.version>
-        <hamcrest.version>3.0</hamcrest.version>
         <webdrivermanager.version>6.4.0</webdrivermanager.version>
         <!-- TestNG suite to run; override with -Dtestng.suite=path/to/suite.xml -->
         <testng.suite>src/test/resources/testng.xml</testng.suite>
@@ -57,11 +56,6 @@
             <version>${allure.version}</version>
         </dependency>
         <dependency>
-            <groupId>org.hamcrest</groupId>
-            <artifactId>hamcrest</artifactId>
-            <version>${hamcrest.version}</version>
-        </dependency>
-        <dependency>
             <groupId>io.github.bonigarcia</groupId>
             <artifactId>webdrivermanager</artifactId>
             <version>${webdrivermanager.version}</version>
@@ -76,6 +70,8 @@
                 <version>${maven.compiler.plugin}</version>
                 <configuration>
                     <release>${maven.compiler.release}</release>
+                    <showDeprecation>true</showDeprecation>
+                    <showWarnings>true</showWarnings>
                 </configuration>
             </plugin>
             <plugin>

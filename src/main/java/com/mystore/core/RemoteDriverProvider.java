@@ -1,5 +1,6 @@
 package com.mystore.core;
 
+import com.codeborne.selenide.Configuration;
 import com.codeborne.selenide.WebDriverProvider;
 import com.mystore.helpers.TestConfig;
 import org.jspecify.annotations.NonNull;
@@ -8,10 +9,11 @@ import org.openqa.selenium.MutableCapabilities;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.firefox.FirefoxOptions;
+import org.openqa.selenium.remote.CapabilityType;
 import org.openqa.selenium.remote.RemoteWebDriver;
 
 import java.net.MalformedURLException;
-import java.net.URL;
+import java.net.URI;
 import java.util.Map;
 
 /**
@@ -27,6 +29,8 @@ public class RemoteDriverProvider implements WebDriverProvider {
             case FIREFOX -> firefoxOptions(config);
             case OPERA -> operaOptions(config);
         };
+        // Selenide applies Configuration.pageLoadStrategy only to drivers it creates itself
+        capabilities.setCapability(CapabilityType.PAGE_LOAD_STRATEGY, Configuration.pageLoadStrategy);
         // Blank version = take whatever the grid node has
         String version = config.remoteBrowserVersion(config.browser());
         if (!version.isBlank()) {
@@ -36,8 +40,9 @@ public class RemoteDriverProvider implements WebDriverProvider {
             capabilities.setCapability("selenoid:options", Map.of("enableVNC", true, "enableVideo", true));
         }
         try {
-            return new RemoteWebDriver(new URL(config.remoteUrl()), capabilities);
-        } catch (MalformedURLException e) {
+            // URI.create(..).toURL() instead of new URL(String), deprecated since Java 20
+            return new RemoteWebDriver(URI.create(config.remoteUrl()).toURL(), capabilities);
+        } catch (MalformedURLException | IllegalArgumentException e) {
             throw new IllegalArgumentException("Invalid remote driver URL: " + config.remoteUrl(), e);
         }
     }

@@ -6,8 +6,8 @@ import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
 
+import static com.mystore.helpers.Driver.attachScreenshot;
 import static com.mystore.helpers.Driver.isDriverStarted;
-import static com.mystore.helpers.Driver.screenshot;
 
 public class TestListener implements ITestListener {
 
@@ -29,7 +29,7 @@ public class TestListener implements ITestListener {
         // If the failure was "browser never started / already dead", taking a screenshot
         // would itself throw and mask the real failure
         if (isDriverStarted()) {
-            screenshot();
+            attachScreenshot();
         }
     }
 
@@ -37,10 +37,6 @@ public class TestListener implements ITestListener {
     public void onTestSkipped(ITestResult result) {
         logger.warn("Skipped: {} — {}", result.getMethod().getMethodName(),
                 result.getThrowable() != null ? result.getThrowable().getMessage() : "no reason");
-    }
-
-    @Override
-    public void onTestFailedButWithinSuccessPercentage(ITestResult result) {
     }
 
     @Override
